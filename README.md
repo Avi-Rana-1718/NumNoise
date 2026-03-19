@@ -1,0 +1,1 @@
+NumNoise is a terminal-based step sequencer written in Java. Each digit you type maps to a sound — string them together and you've got a sequence.
